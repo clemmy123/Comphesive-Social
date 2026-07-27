@@ -1,0 +1,19 @@
+{
+    "$schema": "https://www.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "concurrently -n api,web -c \"#0b6e6e,#e8b86d\" \"php artisan serve --host=127.0.0.1 --port=8000\" \"npm run dev --prefix frontend\"",
+        "build": "npm run build --prefix frontend",
+        "dev:api": "php artisan serve --host=127.0.0.1 --port=8000",
+        "dev:web": "npm run dev --prefix frontend"
+    },
+    "devDependencies": {
+        "@tailwindcss/vite": "^4.0.0",
+        "axios": "^1.11.0",
+        "concurrently": "^9.0.1",
+        "laravel-vite-plugin": "^2.0.0",
+        "tailwindcss": "^4.0.0",
+        "vite": "^7.0.7"
+    }
+}

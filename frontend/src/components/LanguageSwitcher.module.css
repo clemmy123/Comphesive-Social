@@ -1,0 +1,90 @@
+.trigger {
+  height: auto !important;
+  padding: 0.35rem 0.65rem !important;
+  border-radius: 999px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+}
+
+.triggerInner {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.flagImg {
+  width: 28px;
+  height: 18px;
+  object-fit: cover;
+  border-radius: 3px;
+  box-shadow: 0 0 0 1px rgba(15, 61, 62, 0.15);
+  flex-shrink: 0;
+  display: block;
+}
+
+.triggerLabel {
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.chevron {
+  font-size: 0.65rem;
+  opacity: 0.8;
+}
+
+.option {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 180px;
+  padding: 0.2rem 0;
+}
+
+.optionText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.optionText strong {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #0f3d3e;
+}
+
+.optionText small {
+  font-size: 0.72rem;
+  color: #4a6565;
+}
+
+.lightTrigger {
+  background: rgba(11, 110, 110, 0.08) !important;
+  color: #0f3d3e !important;
+  border: 1px solid rgba(11, 110, 110, 0.15) !important;
+}
+
+.lightTrigger:hover {
+  background: rgba(11, 110, 110, 0.14) !important;
+  color: #0f3d3e !important;
+}
+
+.darkTrigger {
+  background: rgba(250, 252, 251, 0.14) !important;
+  color: #fafcfb !important;
+  border: 1px solid rgba(250, 252, 251, 0.28) !important;
+}
+
+.darkTrigger:hover {
+  background: rgba(250, 252, 251, 0.22) !important;
+  color: #fafcfb !important;
+}
+
+.darkTrigger .flagImg {
+  box-shadow: 0 0 0 1px rgba(250, 252, 251, 0.35);
+}
+
+@media (max-width: 640px) {
+  .triggerLabel {
+    display: none;
+  }
+}

@@ -1,0 +1,56 @@
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.nembo {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  flex-shrink: 0;
+  display: block;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.2));
+}
+
+.brandName {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0b6e6e;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.dark .brandName {
+  color: #fafcfb;
+}
+
+.dark .nembo {
+  filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.35));
+}
+
+.compact .nembo {
+  width: 48px;
+  height: 48px;
+}
+
+.compact .brandName {
+  font-size: 1.05rem;
+  white-space: normal;
+  max-width: 11.5rem;
+}
+
+@media (max-width: 640px) {
+  .nembo {
+    width: 44px;
+    height: 44px;
+  }
+
+  .brandName {
+    font-size: 1rem;
+  }
+}

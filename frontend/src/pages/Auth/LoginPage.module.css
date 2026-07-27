@@ -1,0 +1,359 @@
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.bg {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(circle at 18% 22%, rgba(244, 217, 168, 0.18), transparent 20%),
+    radial-gradient(circle at 78% 80%, rgba(61, 142, 165, 0.16), transparent 26%),
+    linear-gradient(125deg, #0f3d3e 0%, #0b6e6e 22%, #2a9d8f 46%, #3d8ea5 72%, #e8b86d 100%);
+  background-size: 220% 220%;
+  animation: gradientDrift 16s ease infinite;
+}
+
+.shell {
+  position: relative;
+  z-index: 1;
+  width: min(1120px, 100%);
+  min-height: min(760px, calc(100vh - 3rem));
+  display: flex;
+  flex-direction: column;
+  border-radius: 32px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(6, 28, 30, 0.28);
+  background: rgba(250, 252, 251, 0.88);
+  backdrop-filter: blur(12px);
+}
+
+.shellTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1.35rem;
+  border-bottom: 1px solid #d5e8e6;
+  background: linear-gradient(180deg, #ffffff 0%, #f3faf8 100%);
+}
+
+.shellMain {
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(360px, 0.88fr);
+  min-height: 0;
+}
+
+.backHome {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #0b6e6e;
+  transition: color 0.2s ease;
+}
+
+.backHome:hover {
+  color: #0f3d3e;
+  text-decoration: underline;
+}
+
+.showcase {
+  position: relative;
+  padding: 1.5rem 2rem 2rem;
+  color: #fafcfb;
+  background:
+    linear-gradient(145deg, rgba(10, 47, 48, 0.94) 0%, rgba(11, 110, 110, 0.88) 28%, rgba(42, 157, 143, 0.74) 58%, rgba(61, 142, 165, 0.62) 80%, rgba(232, 184, 109, 0.42) 100%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0));
+  display: flex;
+  flex-direction: column;
+}
+
+.showcaseGlow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 30% 18%, rgba(250, 252, 251, 0.2), transparent 18%),
+    radial-gradient(circle at 78% 82%, rgba(244, 217, 168, 0.22), transparent 24%);
+  pointer-events: none;
+}
+
+.showcaseBody {
+  position: relative;
+  z-index: 1;
+  max-width: 520px;
+  margin: auto;
+  padding: 1rem 0 0.5rem;
+  text-align: center;
+}
+
+.orbitZone {
+  position: relative;
+  width: min(100%, 380px);
+  height: 300px;
+  margin: 0 auto 1.5rem;
+}
+
+.orbitRing,
+.orbitRingInner {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px solid rgba(250, 252, 251, 0.22);
+  left: 50%;
+  top: 50%;
+  pointer-events: none;
+}
+
+.orbitRing {
+  width: 248px;
+  height: 248px;
+  margin: -124px 0 0 -124px;
+  box-shadow: inset 0 0 0 1px rgba(250, 252, 251, 0.05);
+}
+
+.orbitRingInner {
+  width: 168px;
+  height: 168px;
+  margin: -84px 0 0 -84px;
+  border-style: dashed;
+  border-color: rgba(232, 184, 109, 0.34);
+}
+
+.cswisCore {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 3;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  padding: 0.25rem 0.5rem;
+}
+
+.cswisMark {
+  margin: 0;
+  font-size: 1.55rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+  text-indent: 0.18em;
+  line-height: 1;
+  color: #fafcfb;
+  text-shadow: 0 4px 18px rgba(6, 28, 30, 0.28);
+}
+
+.cswisCaption {
+  margin: 0.45rem 0 0;
+  max-width: 140px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(250, 252, 251, 0.82);
+}
+
+.heroSubtitle {
+  max-width: 450px;
+  font-size: 1.08rem;
+  line-height: 1.7;
+  color: rgba(250, 252, 251, 0.9);
+  margin: 0 auto 1.25rem;
+}
+
+.poweredBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  margin-bottom: 2rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f3d3e;
+  background: linear-gradient(120deg, rgba(250, 252, 251, 0.92), rgba(232, 244, 244, 0.88));
+  box-shadow: 0 12px 30px rgba(6, 28, 30, 0.12);
+}
+
+.orbitCards {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.orbitSlot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  transform: rotate(calc(var(--slot) * 120deg)) translateY(-132px) rotate(calc(var(--slot) * -120deg));
+}
+
+.featureCard {
+  width: 112px;
+  padding: 0.7rem 0.55rem 0.75rem;
+  border-radius: 16px;
+  background: linear-gradient(160deg, rgba(250, 252, 251, 0.94), rgba(232, 244, 244, 0.88));
+  border: 1px solid rgba(250, 252, 251, 0.65);
+  box-shadow:
+    0 14px 28px rgba(6, 28, 30, 0.18),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+
+.featureIcon {
+  width: 2rem;
+  height: 2rem;
+  display: inline-grid;
+  place-items: center;
+  margin-bottom: 0.5rem;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  color: #0b6e6e;
+  background: linear-gradient(135deg, #e8f4f4 0%, #fafcfb 100%);
+  box-shadow: 0 4px 12px rgba(11, 110, 110, 0.12);
+}
+
+.featureCard h3 {
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #0f3d3e;
+  line-height: 1.25;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.panel {
+  background: rgba(250, 252, 251, 0.98);
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem 1.75rem;
+}
+
+.formWrap {
+  width: min(100%, 390px);
+  margin: auto;
+}
+
+.subtitle {
+  text-align: center;
+  color: #667b7c;
+  font-size: 1rem;
+  margin-bottom: 2rem;
+}
+
+.input {
+  border-radius: 16px !important;
+}
+
+.submitBtn {
+  height: 54px !important;
+  border: none !important;
+  border-radius: 16px !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+  background: linear-gradient(120deg, #0b6e6e 0%, #2a9d8f 46%, #3d8ea5 100%) !important;
+  box-shadow: 0 14px 30px rgba(42, 157, 143, 0.28);
+}
+
+.submitBtn :global(span) {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.helper {
+  margin-top: 1.1rem;
+  text-align: center;
+  color: #7a8f90;
+  font-size: 0.92rem;
+}
+
+@media (max-width: 980px) {
+  .shellMain {
+    grid-template-columns: 1fr;
+  }
+
+  .showcase {
+    padding-bottom: 1.5rem;
+  }
+
+  .orbitZone {
+    width: min(100%, 340px);
+    height: 280px;
+  }
+
+  .panel {
+    padding-top: 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 0.75rem;
+  }
+
+  .shell {
+    border-radius: 24px;
+    min-height: auto;
+  }
+
+  .showcase,
+  .panel {
+    padding: 1rem;
+  }
+
+  .orbitZone {
+    height: auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.85rem;
+    padding-top: 0.25rem;
+  }
+
+  .cswisCore {
+    position: static;
+    transform: none;
+    margin-bottom: 0.15rem;
+  }
+
+  .cswisMark {
+    font-size: 1.25rem;
+  }
+
+  .cswisCaption {
+    max-width: 160px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .orbitRing,
+  .orbitRingInner {
+    display: none;
+  }
+
+  .orbitCards {
+    position: static;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.55rem;
+    width: 100%;
+  }
+
+  .orbitSlot {
+    position: static;
+    width: auto;
+    height: auto;
+    transform: none;
+  }
+
+  .featureCard {
+    width: 100%;
+    transform: none;
+  }
+}

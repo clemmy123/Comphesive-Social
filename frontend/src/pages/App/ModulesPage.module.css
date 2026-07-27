@@ -1,0 +1,46 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  padding: 1.5rem 0;
+  border-top: 2px solid #0b6e6e;
+  transition: opacity 0.2s;
+}
+
+.card:hover:not(.disabled) {
+  opacity: 0.85;
+}
+
+.card h3 {
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  color: #0f3d3e;
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  color: #4a6565;
+  line-height: 1.5;
+  margin-bottom: 0.75rem;
+}
+
+.link {
+  color: #0b6e6e;
+  font-weight: 600;
+  font-size: 0.875rem;
+}
+
+.disabled {
+  opacity: 0.5;
+  border-top-color: #c5d5d5;
+}
+
+.soon {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #4a6565;
+}

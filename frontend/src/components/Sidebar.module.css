@@ -1,0 +1,26 @@
+.sider {
+  border-right: 1px solid #e0eded !important;
+  background: linear-gradient(180deg, #ffffff 0%, #f3faf8 100%) !important;
+}
+
+.brandTop {
+  display: flex;
+  align-items: center;
+  min-height: 84px;
+  padding: 0.65rem 1rem;
+  border-bottom: 1px solid #d5e8e6;
+  background: linear-gradient(180deg, #ffffff 0%, #f3faf8 100%);
+}
+
+.brandLink {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.menu {
+  border: none !important;
+  background: transparent !important;
+}

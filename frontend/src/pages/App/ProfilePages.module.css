@@ -1,0 +1,26 @@
+.panel {
+  background: linear-gradient(180deg, #fff 0%, #f5fbfa 100%);
+  border: 1px solid #d5e8e6;
+  border-radius: 12px;
+  padding: 0.5rem;
+  overflow: hidden;
+}
+
+.heroCard {
+  background: linear-gradient(125deg, #0f3d3e 0%, #0b6e6e 35%, #2a9d8f 70%, #e8b86d 100%);
+  border-radius: 12px;
+  padding: 1.5rem 1.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.sectionTitle {
+  margin: 0.5rem 0 1rem !important;
+  font-family: var(--font-display) !important;
+  color: #0f3d3e !important;
+}
+
+.statCard {
+  border-radius: 10px !important;
+  border-color: #d5e8e6 !important;
+  background: linear-gradient(160deg, #ffffff, #eef7f6) !important;
+}
